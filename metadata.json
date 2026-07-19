@@ -1,0 +1,6 @@
+{
+  "name": "University Housing System",
+  "description": "نظام ويب متكامل لإدارة الأقسام الداخلية والطلبة الوافدين في الجامعات مع لوحة تحكم ذكية وصلاحيات متعددة ودعم الربط البرمجي مع Google Apps Script وقواعد بيانات PostgreSQL",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

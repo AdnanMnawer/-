@@ -1,0 +1,599 @@
+{
+  "users": [
+    {
+      "id": "USR-1",
+      "username": "admin",
+      "fullName": "م. عبد الرحمن الحامد (مدير النظام)",
+      "passwordHash": "240eb518567527130df00744c492b3d0d61ca4f8ef0f04e0e470877a56475fb1",
+      "role": "admin"
+    },
+    {
+      "id": "USR-2",
+      "username": "manager1",
+      "fullName": "أ. فيصل العتيبي (أمين مجمع الفارابي)",
+      "passwordHash": "8283a005080e77d018b387431e67fa807c4ba98418c39e0839e943265eb63406",
+      "role": "housing_manager",
+      "buildingId": "BLD-A"
+    },
+    {
+      "id": "USR-3",
+      "username": "affairs1",
+      "fullName": "د. نادية الخالدي (شعبة الإسكان)",
+      "passwordHash": "a9b23b367fa1c744f475a89e080922883f3e23c898c8c4df27df78330e7ccf72",
+      "role": "student_affairs"
+    },
+    {
+      "id": "USR-4",
+      "username": "supervisor1",
+      "fullName": "أ. حامد الشمري (مشرف الفارابي)",
+      "passwordHash": "5765792ecf69632822a84d4c53c07223e7b1625f69df7318ec723145f0612985",
+      "role": "supervisor",
+      "buildingId": "BLD-A"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "BLD-2918",
+      "name": "القسم الداخلي رقم 6",
+      "gender": "male",
+      "totalRooms": 0
+    },
+    {
+      "id": "BLD-0801",
+      "name": "القسم الداخلي رقم 7",
+      "gender": "female",
+      "totalRooms": 0
+    }
+  ],
+  "rooms": [],
+  "students": [
+    {
+      "id": "ST-1001",
+      "fullName": "أحمد بن علي الفارسي",
+      "nationality": "اليمن",
+      "passportNo": "P-OM-98213",
+      "passportExpiry": "2026-08-15",
+      "residencyNo": "R-IQ-449102",
+      "residencyExpiry": "2026-07-20",
+      "status": "active",
+      "buildingId": "BLD-A",
+      "roomId": "RM-101",
+      "bedNo": 1,
+      "phone": "+96891234567",
+      "email": "ahmed.ali@university.edu",
+      "passportDocUrl": "https://drive.google.com/file/d/1passport_ahmed_ali_demo/view",
+      "residencyDocUrl": "https://drive.google.com/file/d/1residency_ahmed_ali_demo/view",
+      "createdAt": "2026-01-10T10:30:00.000Z",
+      "college": "",
+      "department": "",
+      "province": "",
+      "studyStage": "",
+      "studyType": "",
+      "grantType": "",
+      "gender": "male"
+    },
+    {
+      "id": "ST-1002",
+      "fullName": "محمد الفاتح قايا",
+      "nationality": "تركي",
+      "passportNo": "P-TR-33920",
+      "passportExpiry": "2026-07-18",
+      "residencyNo": "R-IQ-201994",
+      "residencyExpiry": "2027-02-15",
+      "status": "active",
+      "buildingId": "BLD-B",
+      "roomId": "RM-201",
+      "bedNo": 2,
+      "phone": "+905551234567",
+      "email": "m.fatih@university.edu",
+      "passportDocUrl": "https://drive.google.com/file/d/1passport_fatih_kaya/view",
+      "residencyDocUrl": "https://drive.google.com/file/d/1residency_fatih_kaya/view",
+      "createdAt": "2026-01-12T11:15:00.000Z",
+      "college": "",
+      "department": "",
+      "province": "",
+      "gender": "male"
+    },
+    {
+      "id": "ST-1003",
+      "fullName": "ياسمين عبد الله حداد",
+      "nationality": "أردنية",
+      "passportNo": "P-JO-77821",
+      "passportExpiry": "2028-11-30",
+      "residencyNo": "R-IQ-882103",
+      "residencyExpiry": "2027-09-12",
+      "status": "active",
+      "buildingId": "BLD-B",
+      "roomId": "RM-201",
+      "bedNo": 1,
+      "phone": "+962791234567",
+      "email": "yasmin.haddad@university.edu",
+      "passportDocUrl": "https://drive.google.com/file/d/1passport_yasmin_haddad/view",
+      "residencyDocUrl": "https://drive.google.com/file/d/1residency_yasmin_haddad/view",
+      "createdAt": "2026-02-05T09:00:00.000Z",
+      "gender": "female"
+    },
+    {
+      "id": "ST-1004",
+      "fullName": "مارك جان دو",
+      "nationality": "فرنسي",
+      "passportNo": "P-FR-55102",
+      "passportExpiry": "2029-03-22",
+      "residencyNo": "R-IQ-662109",
+      "residencyExpiry": "2027-12-19",
+      "status": "leave",
+      "buildingId": "BLD-A",
+      "roomId": "RM-102",
+      "bedNo": 1,
+      "phone": "+33612345678",
+      "email": "jean.dupont@university.edu",
+      "passportDocUrl": "https://drive.google.com/file/d/1passport_jean_dupont/view",
+      "residencyDocUrl": "https://drive.google.com/file/d/1residency_jean_dupont/view",
+      "createdAt": "2026-02-15T14:22:00.000Z",
+      "gender": "male"
+    }
+  ],
+  "leaveRequests": [
+    {
+      "id": "LR-1",
+      "studentId": "ST-1004",
+      "studentName": "مارك جان دو",
+      "buildingId": "BLD-A",
+      "type": "weekend",
+      "startDate": "2026-07-01",
+      "endDate": "2026-07-04",
+      "status": "approved",
+      "reason": "زيارة أقارب في العاصمة بغداد خلال عطلة نهاية الأسبوع",
+      "approvedBy": "affairs1",
+      "createdAt": "2026-06-29T08:30:00.000Z"
+    },
+    {
+      "id": "LR-2",
+      "studentId": "ST-1001",
+      "studentName": "أحمد بن علي الفارسي",
+      "buildingId": "BLD-A",
+      "type": "sick",
+      "startDate": "2026-07-05",
+      "endDate": "2026-07-10",
+      "status": "pending",
+      "reason": "إجازة مرضية للفحص الطبي في المستشفى التعليمي",
+      "createdAt": "2026-07-01T15:40:00.000Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "ATT-1",
+      "studentId": "ST-1001",
+      "studentName": "أحمد بن علي الفارسي",
+      "buildingId": "BLD-A",
+      "roomId": "RM-101",
+      "date": "2026-06-30",
+      "status": "present",
+      "notes": "ملتزم بالتعليمات",
+      "recordedBy": "supervisor1",
+      "createdAt": "2026-06-30T21:10:00.000Z"
+    },
+    {
+      "id": "ATT-2",
+      "studentId": "ST-1002",
+      "studentName": "محمد الفاتح قايا",
+      "buildingId": "BLD-A",
+      "roomId": "RM-101",
+      "date": "2026-06-30",
+      "status": "absent",
+      "notes": "غياب بدون عذر مسبق",
+      "recordedBy": "supervisor1",
+      "createdAt": "2026-06-30T21:11:00.000Z"
+    },
+    {
+      "id": "ATT-3",
+      "studentId": "ST-1004",
+      "studentName": "مارك جان دو",
+      "buildingId": "BLD-A",
+      "roomId": "RM-102",
+      "date": "2026-06-30",
+      "status": "leave",
+      "notes": "مجاز رسمياً بموجب طلب رقم LR-1",
+      "recordedBy": "supervisor1",
+      "createdAt": "2026-06-30T21:12:00.000Z"
+    },
+    {
+      "id": "ATT-4",
+      "studentId": "ST-1002",
+      "studentName": "محمد الفاتح قايا",
+      "buildingId": "BLD-A",
+      "roomId": "RM-101",
+      "date": "2026-07-01",
+      "status": "absent",
+      "notes": "الغياب المتتالي الثاني - تم الاتصال به ولم يجب",
+      "recordedBy": "supervisor1",
+      "createdAt": "2026-07-01T21:05:00.000Z"
+    },
+    {
+      "id": "ATT-1783583259379-213",
+      "studentId": "ST-1001",
+      "studentName": "أحمد بن علي الفارسي",
+      "buildingId": "BLD-A",
+      "roomId": "RM-101",
+      "date": "2026-07-09",
+      "status": "present",
+      "notes": "",
+      "recordedBy": "supervisor1",
+      "createdAt": "2026-07-09T07:47:39.379Z"
+    },
+    {
+      "id": "ATT-1783583259379-187",
+      "studentId": "ST-1004",
+      "studentName": "مارك جان دو",
+      "buildingId": "BLD-A",
+      "roomId": "RM-102",
+      "date": "2026-07-09",
+      "status": "leave",
+      "notes": "الطالب مجاز ومغادر للأقسام بموافقة إدارية معتمدة",
+      "recordedBy": "supervisor1",
+      "createdAt": "2026-07-09T07:47:39.379Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "LOG-1783584169541-377",
+      "action": "تعديل بيانات طالب",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:02:49.541Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تعديل بيانات الطالب أحمد بن علي الفارسي (ST-1001). الحالة الجديدة: active"
+    },
+    {
+      "id": "LOG-1783584168426-269",
+      "action": "تعديل بيانات طالب",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:02:48.426Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تعديل بيانات الطالب أحمد بن علي الفارسي (ST-1001). الحالة الجديدة: active"
+    },
+    {
+      "id": "LOG-1783584151615-170",
+      "action": "تعديل بيانات طالب",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:02:31.615Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تعديل بيانات الطالب أحمد بن علي الفارسي (ST-1001). الحالة الجديدة: active"
+    },
+    {
+      "id": "LOG-1783584118045-711",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:01:58.045Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783584114634-245",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:01:54.634Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783584109729-729",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:01:49.729Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783584104983-364",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:01:44.983Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783584097762-362",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:01:37.762Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783584097002-265",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:01:37.002Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783584096052-599",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:01:36.052Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783584088081-132",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:01:28.081Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783584080493-159",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:01:20.493Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783584072015-596",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:01:12.015Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783584070792-581",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T08:01:10.792Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783583281870-627",
+      "action": "تسجيل دخول ناجح",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T07:48:01.870Z",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "details": "تم تسجيل دخول المستخدم د. نادية الخالدي (شعبة الإسكان) بنجاح."
+    },
+    {
+      "id": "LOG-1783583268936-219",
+      "action": "تسجيل دخول ناجح",
+      "user": "manager1",
+      "role": "housing_manager",
+      "timestamp": "2026-07-09T07:47:48.936Z",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "details": "تم تسجيل دخول المستخدم أ. فيصل العتيبي (أمين مجمع الفارابي) بنجاح."
+    },
+    {
+      "id": "LOG-1783583259380-576",
+      "action": "تسجيل حضور وغياب يومي",
+      "user": "supervisor1",
+      "role": "supervisor",
+      "timestamp": "2026-07-09T07:47:39.380Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تسجيل غياب وحضور لعدد 2 طلاب لتاريخ 2026-07-09. التنبيهات الصادرة: 0"
+    },
+    {
+      "id": "LOG-1783583242755-959",
+      "action": "تسجيل دخول ناجح",
+      "user": "supervisor1",
+      "role": "supervisor",
+      "timestamp": "2026-07-09T07:47:22.755Z",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "details": "تم تسجيل دخول المستخدم أ. حامد الشمري (مشرف الفارابي) بنجاح."
+    },
+    {
+      "id": "LOG-1783583195314-346",
+      "action": "تسجيل دخول ناجح",
+      "user": "manager1",
+      "role": "housing_manager",
+      "timestamp": "2026-07-09T07:46:35.314Z",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "details": "تم تسجيل دخول المستخدم أ. فيصل العتيبي (أمين مجمع الفارابي) بنجاح."
+    },
+    {
+      "id": "LOG-1783583171277-349",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T07:46:11.277Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783583163399-186",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T07:46:03.399Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783583150880-583",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T07:45:50.880Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783583149988-872",
+      "action": "تحديث خيارات الحقول",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T07:45:49.988Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تحديث خيارات الحقول والمعاجم في النظام."
+    },
+    {
+      "id": "LOG-1783583137600-288",
+      "action": "تسجيل دخول ناجح",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T07:45:37.600Z",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "details": "تم تسجيل دخول المستخدم د. نادية الخالدي (شعبة الإسكان) بنجاح."
+    },
+    {
+      "id": "LOG-1783583132870-593",
+      "action": "تسجيل دخول ناجح",
+      "user": "admin",
+      "role": "admin",
+      "timestamp": "2026-07-09T07:45:32.870Z",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "details": "تم تسجيل دخول المستخدم م. عبد الرحمن الحامد (مدير النظام) بنجاح."
+    },
+    {
+      "id": "LOG-1783583123666-819",
+      "action": "تسجيل دخول ناجح",
+      "user": "affairs1",
+      "role": "student_affairs",
+      "timestamp": "2026-07-09T07:45:23.666Z",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "details": "تم تسجيل دخول المستخدم د. نادية الخالدي (شعبة الإسكان) بنجاح."
+    },
+    {
+      "id": "LOG-1783583059808-221",
+      "action": "تعديل بيانات طالب",
+      "user": "admin",
+      "role": "admin",
+      "timestamp": "2026-07-09T07:44:19.808Z",
+      "deviceInfo": "Unknown Device",
+      "details": "تم تعديل بيانات الطالب محمد الفاتح قايا (ST-1002). الحالة الجديدة: active"
+    },
+    {
+      "id": "LOG-1783582366705-430",
+      "action": "تسجيل دخول ناجح",
+      "user": "admin",
+      "role": "admin",
+      "timestamp": "2026-07-09T07:32:46.705Z",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "details": "تم تسجيل دخول المستخدم م. عبد الرحمن الحامد (مدير النظام) بنجاح."
+    },
+    {
+      "id": "LOG-1783581941873-51",
+      "action": "تسجيل دخول ناجح",
+      "user": "manager1",
+      "role": "housing_manager",
+      "timestamp": "2026-07-09T07:25:41.873Z",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "details": "تم تسجيل دخول المستخدم أ. فيصل العتيبي (أمين مجمع الفارابي) بنجاح."
+    },
+    {
+      "id": "LOG-1783581135744-589",
+      "action": "تسجيل دخول ناجح",
+      "user": "admin",
+      "role": "admin",
+      "timestamp": "2026-07-09T07:12:15.744Z",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "details": "تم تسجيل دخول المستخدم م. عبد الرحمن الحامد (مدير النظام) بنجاح."
+    },
+    {
+      "id": "LOG-1",
+      "action": "تهيأة قاعدة البيانات",
+      "user": "النظام الآلي",
+      "role": "admin",
+      "timestamp": "2026-07-02T01:00:00.000Z",
+      "deviceInfo": "Server Setup",
+      "details": "تم تهيأة جداول ومستخدمي نظام إدارة الأقسام الداخلية بنجاح."
+    }
+  ],
+  "countries": [
+    "سوريا",
+    "اليمن",
+    "فلسطين",
+    "تركيا",
+    "عُمان",
+    "السودان",
+    "الأردن",
+    "مصر",
+    "لبنان"
+  ],
+  "colleges": [
+    "كلية الهندسة",
+    "كلية الطب البشري",
+    "كلية العلوم",
+    "كلية القانون",
+    "كلية الصيدلة",
+    "كلية الآداب"
+  ],
+  "departments": [
+    {
+      "college": "كلية الهندسة",
+      "name": "هندسة الحاسبات"
+    },
+    {
+      "college": "كلية الهندسة",
+      "name": "الهندسة المدنية"
+    },
+    {
+      "college": "كلية الهندسة",
+      "name": "الهندسة الكهربائية"
+    },
+    {
+      "college": "كلية الطب البشري",
+      "name": "الطب البشري والجراحة"
+    },
+    {
+      "college": "كلية العلوم",
+      "name": "علوم الحاسوب"
+    },
+    {
+      "college": "كلية القانون",
+      "name": "القانون العام"
+    }
+  ],
+  "provinces": [
+    "بغداد",
+    "النجف الأشرف",
+    "كربلاء المقدسة",
+    "البصرة",
+    "نينوى",
+    "بابل",
+    "الأنبار"
+  ],
+  "apartments": [
+    "شقة ١",
+    "شقة ٢",
+    "شقة ٣",
+    "شقة ٤",
+    "شقة ٥"
+  ],
+  "stages": [
+    "المرحلة الأولى",
+    "المرحلة الثانية",
+    "المرحلة الثالثة",
+    "المرحلة الرابعة",
+    "المرحلة الخامسة",
+    "المرحلة السادسة",
+    "بحثية",
+    "تحضيرية"
+  ],
+  "studyTypes": [
+    "بكالوريوس",
+    "ماجستير",
+    "دكتوراة"
+  ],
+  "grantTypes": [
+    "منحة مجانية كاملة",
+    "منحة جزئية",
+    "نفقة خاصة"
+  ]
+}
